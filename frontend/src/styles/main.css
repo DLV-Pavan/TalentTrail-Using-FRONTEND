@@ -1,0 +1,127 @@
+:root {
+  --primary-navy: #182B49;
+  --primary-blue: #2563EB;
+  --accent-teal: #0D9488;
+  --bg-light: #F8FAFC;
+  --card-border: #E2E8F0;
+  --text-dark: #0F172A;
+  --text-muted: #64748B;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+}
+
+.brand-badge {
+  background: linear-gradient(135deg, #182B49 0%, #2563EB 100%);
+  color: #FFFFFF;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.custom-card {
+  background: #FFFFFF;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.custom-card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+}
+
+.job-card {
+  border-left: 4px solid var(--primary-blue);
+}
+
+.stage-badge-Applied {
+  background-color: #E2E8F0;
+  color: #334155;
+}
+
+.stage-badge-Screening {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.stage-badge-Interview {
+  background-color: #DBEAFE;
+  color: #1E40AF;
+}
+
+.stage-badge-Offer {
+  background-color: #E0E7FF;
+  color: #3730A3;
+}
+
+.stage-badge-Hired {
+  background-color: #D1FAE5;
+  color: #065F46;
+}
+
+.stage-badge-Rejected {
+  background-color: #FEE2E2;
+  color: #991B1B;
+}
+
+.status-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  display: inline-block;
+  text-transform: uppercase;
+}
+
+.nav-link.active {
+  color: var(--primary-blue) !important;
+  font-weight: 600;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #1E3A8A 100%);
+  color: white;
+  border-radius: 16px;
+  padding: 36px 30px;
+  margin-bottom: 28px;
+}
+
+.job-description {
+  white-space: pre-line;
+  line-height: 1.75;
+}
+
+.kanban-board-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.kanban-column {
+  background-color: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.kanban-column-active {
+  background-color: #EFF6FF;
+  border: 2px dashed #2563EB;
+}
+
+.kanban-card {
+  cursor: grab;
+}
+
+.kanban-card:active {
+  cursor: grabbing;
+}
+
+.border-dashed {
+  border-style: dashed !important;
+}
